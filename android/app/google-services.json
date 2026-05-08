@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "376442953127",
+    "project_id": "smart-traveler-2c7bd",
+    "storage_bucket": "smart-traveler-2c7bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:376442953127:android:e1206ded15ba860b34ea82",
+        "android_client_info": {
+          "package_name": "com.example.smart_traveler"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6PY-KWRKSEspsSJQOTea0Lzz-QRSey_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
