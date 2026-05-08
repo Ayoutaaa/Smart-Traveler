@@ -12,3 +12,13 @@ GeneratedPluginRegistrant.java
 key.properties
 **/*.keystore
 **/*.jks
+# Ne pas indexer les builds et outils
+build/
+.dart_tool/
+.gradle/
+android/build/
+
+# Ne pas indexer les fichiers de configuration locale
+local.properties
+.flutter-plugins
+.flutter-plugins-dependencies
